@@ -1,0 +1,172 @@
+.body1{
+    width: 100%;
+    height: 150vh;
+    background-color: white;
+}
+.main3{
+    width: 100%;
+    height: 110vh;
+    background-color: whitesmoke;
+    display: inline-flex;
+}
+.header3{
+    width: 100%;
+    height: 6vh;
+}
+.footer3{
+    width: 100%;
+    height: 40vh;
+    background-color: #000814;
+}
+.main3_div1{
+    width: 50%;
+    height: 110vh;
+    background-color: whitesmoke;
+}
+.main3_div2{
+    width: 50%;
+    height: 110vh;
+    background-color: whitesmoke;
+    display: inline-flex;
+}
+#h200{
+    color: rgb(13, 13, 13);
+    line-height: 1.45;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-top: 60px;
+    margin-left: 210px;
+}
+#p220{
+    color: #000000;
+    margin-left: 320px;
+    margin-top: 10px;
+    font-size: 17px;
+}
+#a200{
+    color: #000000;
+    margin-left: 365px;
+    margin-top: -42px;
+    position: absolute;
+    font-size: 17px;
+    text-decoration: none;
+    font-weight: 500;
+}
+#a200:hover {
+    text-decoration: underline;
+    color: #ffc300;
+}
+#p201{
+    font-weight: 600;
+    color: #000000;
+    margin-top: 40px;
+    margin-left: 185px;
+}
+.divv1{
+  width: 40px;
+  height: 52px;
+  background-color: white;
+  margin-left: 185px;
+  border-radius: 5px;
+  border: 1px solid grey;
+  margin-top: -12px;
+}
+#img200{
+  width: 20px;
+  height: 15px;
+  margin-left: 9px;
+  margin-top: 15px;
+}
+#inp100{
+    width: 462px;
+    height: 52px;
+    margin-left: 221px;
+    border: 1px solid grey;
+    margin-top: -52px;
+    position: absolute;
+    color: black;
+    font-size: 20px;
+}
+#btn200{
+    font-size: 13pt;
+    font-weight: 700;
+    background-color: #ffd60a;
+    width: 500px;
+    border-radius: 10px;
+    height: 52px;
+    margin-left: 183px;
+    margin-top: 55px;
+}
+#svg20000{
+    width: 25px;
+    font-size: 1.5rem;
+    margin-left: 240px;
+    margin-top: -5px;
+}
+#p205{
+    color: #000000;
+    line-height: 1.5;
+    font-weight: 500;
+    margin-left: 270px;
+    margin-top: 20px;
+}
+#a205{
+    text-decoration: none;
+    color: #000000;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-left: 480px;
+    margin-top: -40px;
+    position: absolute;
+}
+.divv2{
+    width: 500px;
+    height: 1px;
+    background-color: rgba(0, 0, 0, 0.12);
+    margin-left: 185px;
+    margin-top: 10px;
+}
+#btn201{
+    font-size: 13pt;
+    font-weight: 700;
+    width: 500px;
+    margin-left: 183px;
+    margin-top: 30px;
+}
+#svg200{
+    width: 40px;
+    height: 25px;
+    margin-top: -5px;
+}
+#btn210{
+    background-color: white;
+    font-size: 13pt;
+    font-weight: 700;
+    width: 500px;
+    margin-left: 183px;
+    margin-top: 20px;   
+}
+#img210{
+    width: 25px;
+    height: 25px;
+    margin-top: -5px;
+    margin-left: 20px;
+}
+#btn211{
+    font-size: 13pt;
+    font-weight: 700;
+    width: 500px;
+    margin-left: 183px;
+    margin-top: 20px;   
+}
+#svg202{
+    width: 40px;
+    height: 25px;
+    margin-top: -5px;
+}
+#img202{
+    width: 400px;
+    height: 400px;
+    margin-top: 150px;
+    margin-left: -30px;
+}
