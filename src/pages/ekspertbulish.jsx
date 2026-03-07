@@ -14,8 +14,8 @@ export default function ekspertbulish() {
                  
               <img id='img1' src="https://connected.uz/assets/logo3.svg" alt="" />
 
-              <a id='a1' href="/etopish">Ekspert topish</a>
-              <a id='a2' href="/ekspertbulish">Ekspert bo'lish</a>
+                    <Link id='a1' to={"/etopish"}>Ekspert topish</Link>
+                    <Link id='a2' to={"/ekspertbulish"}>Ekspert bo'lish</Link>
                  
             </div>
 
@@ -187,9 +187,9 @@ export default function ekspertbulish() {
             </div>
             <div className='footer_div6020'>
             <h4>Kompaniya</h4>
-            <a href="/boglanish">Biz bilan bog‘lanish</a>
-            <a href="/mahfiylik">Maxfiylik siyosati</a>
-            <a href="/tolovqaytarish">To‘lov qaytarish</a>
+            <Link to={"/boglanish"}>Biz bilan bog‘lanish</Link>
+            <Link to={"/mahfiylik"}>Maxfiylik siyosati</Link>
+            <Link to={"/tolovqaytarish"}>To‘lov qaytarish</Link>
           </div>
             <div className='pub3'>
               <h5 id='h1009'>Ijtimoiy tarmoqlarimiz:</h5>

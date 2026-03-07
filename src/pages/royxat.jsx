@@ -1,6 +1,7 @@
 import React from 'react'
 import FloatingInput from "./FloatingInput";
 import '../css/style4.css';
+import { Link } from 'react-router-dom'
 export default function royxat() {
   return (
     <div className='div1000'>
@@ -10,8 +11,8 @@ export default function royxat() {
             <svg id='svg11000' class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium mui-vubbuv" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="MenuIcon"><path d="M3 18h18v-2H3zm0-5h18v-2H3zm0-7v2h18V6z"></path></svg>
             </div>
             <div className='header_div2000'> 
-                <a href="">Ekspert topish</a>
-                <a href="/ekspertbulish">Ekspert bo'lish</a>
+                  <Link id='a1' to={"/etopish"}>Ekspert topish</Link>
+              <Link id='a2' to={"/ekspertbulish"}>Ekspert bo'lish</Link>
             </div>
             <div className='header_div3000'><img id='img2000' src="https://connected.uz/assets/logo3.svg" alt="" /></div>
             <div className='header_div4000'><i id='icon1' class="fa-solid fa-globe"></i></div>
@@ -113,9 +114,9 @@ export default function royxat() {
           </div>
           <div className='footer_div2000'>
             <h4>Kompaniya</h4>
-            <a href="/boglanish">Biz bilan bog‘lanish</a>
-            <a href="/mahfiylik">Maxfiylik siyosati</a>
-            <a href="/tolovqaytarish">To‘lov qaytarish</a>
+            <Link to={"/boglanish"}>Biz bilan bog‘lanish</Link>
+            <Link to={"/mahfiylik"}>Maxfiylik siyosati</Link>
+            <Link to={"/tolovqaytarish"}>To‘lov qaytarish</Link>
           </div>
           <div className='footer_div3000'>
             <h4>Ijtimoiy tarmoqlarimiz:</h4>
