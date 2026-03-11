@@ -17,7 +17,7 @@
   width: 100%;
   height: 12vh;
 }
-.header_div6010{
+.header_div601{
   display: inline-flex;
   justify-content: space-between;
   width: 100%;
@@ -1382,6 +1382,10 @@
     }
   }
   @media (max-width: 576px) {
+    .header_div6011{
+      
+      background-color: red;
+    }
     .diw1,
     .diw2,
     .diw3 {

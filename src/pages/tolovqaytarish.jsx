@@ -9,7 +9,7 @@ export default function Boglanish() {
           <div className="header_diw1">
             <svg
               id="svg1100"
-              class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium mui-vubbuv"
+              className="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium mui-vubbuv"
               focusable="false"
               aria-hidden="true"
               viewBox="0 0 24 24"
@@ -27,7 +27,7 @@ export default function Boglanish() {
           <div className="header_div3100">
             <svg
               id="icon1"
-              class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium mui-12b66l8"
+              className="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium mui-12b66l8"
               focusable="false"
               aria-hidden="true"
               viewBox="0 0 24 24"
@@ -102,7 +102,7 @@ export default function Boglanish() {
           <h4>Ijtimoiy tarmoqlarimiz:</h4>
           <div className="footer_div4100">
             <svg
-              class="MuiSvgIcon-roott MuiSvgIcon-fontSizeMedium mui-vubbuv"
+              className="MuiSvgIcon-roott MuiSvgIcon-fontSizeMedium mui-vubbuv"
               focusable="false"
               aria-hidden="true"
               viewBox="0 0 24 24"
@@ -111,7 +111,7 @@ export default function Boglanish() {
               <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path>
             </svg>
             <svg
-              class="MuiSvgIcon-roott MuiSvgIcon-fontSizeMedium mui-vubbuv"
+              className="MuiSvgIcon-roott MuiSvgIcon-fontSizeMedium mui-vubbuv"
               focusable="false"
               aria-hidden="true"
               viewBox="0 0 24 24"
@@ -120,7 +120,7 @@ export default function Boglanish() {
               <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"></path>
             </svg>
             <svg
-              class="MuiSvgIcon-roott MuiSvgIcon-fontSizeMedium mui-vubbuv"
+              className="MuiSvgIcon-roott MuiSvgIcon-fontSizeMedium mui-vubbuv"
               focusable="false"
               aria-hidden="true"
               viewBox="0 0 24 24"
