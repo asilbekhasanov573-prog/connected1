@@ -21,6 +21,7 @@ export default function Boglanish() {
           </div>
           <div className="header_diw2">
                  <Link id='a1' to={"/etopish"}>Ekspert topish</Link>
+                 <Link id='a2'>Obunalar</Link>
               <Link id='a2' to={"/ekspertbulish"}>Ekspert bo'lish</Link>
             <img src="https://connected.uz/assets/logo3.svg" alt="" />
           </div>
